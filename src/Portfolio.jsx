@@ -554,10 +554,10 @@ export default function Portfolio() {
           ))}
           <div className="dk-sidebar-footer">
             <div className="dk-social-row">
-              <a className="dk-social-icon" href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <a className="dk-social-icon" href="https://github.com/diyakotru" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                 <Github size={15} />
               </a>
-              <a className="dk-social-icon" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <a className="dk-social-icon" href="https://www.linkedin.com/in/diya-kotru-9059a2322/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                 <Linkedin size={15} />
               </a>
               <a className="dk-social-icon" href="mailto:kotrudiya@gmail.com" aria-label="Email">
@@ -817,8 +817,8 @@ export default function Portfolio() {
                 </div>
                 <div><span style={{ color: "#6FD8C7" }}>$</span> open --socials</div>
                 <div style={{ display: "flex", gap: 18, marginTop: 4 }}>
-                  <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
-                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                  <a href="https://github.com/diyakotru" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <a href="https://www.linkedin.com/in/diya-kotru-9059a2322/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                   <a href="#" target="_blank" rel="noopener noreferrer">LeetCode</a>
                 </div>
               </div>
